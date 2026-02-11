@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is João and I'm a brazilian developer, Technic in IT for Internet, and graduating in Computer Engineering.</p>
+<p align="left">My name is João and I'm a brazilian developer, Technic in IT for Internet, and graduating in Software Engineering.</p>
 
 ###
 
