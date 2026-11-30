@@ -52,7 +52,9 @@ Estudante de Engenharia de Software na UniAlfa, técnico em Informática para In
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
-| [Mini VMS](https://github.com/joaovictorcalaca/app-monitoramento-cameras) | Monitora até 64 câmeras por página no navegador, com gravações em linha do tempo. | Node.js, React, Vite, Tailwind CSS |
+| [Mini VMS](https://github.com/joaovictorcalaca/app-monitoramento-cameras) | Monitora até 64 câmeras por página no navegador, com gravações em linha do tempo, perfis de acesso e senhas de câmera criptografadas. Possui modo demonstração e demo hospedada. | Node.js, React, Vite, Tailwind CSS, FFmpeg |
+| [Rehand Play](https://github.com/joaovictorcalaca/rehand-play) | Minijogos de reabilitação motora das mãos controlados pela webcam, rodando no navegador, sem enviar vídeo a servidor. | React, TypeScript, MediaPipe, Vitest, Playwright |
+| [Gesture Control](https://github.com/joaovictorcalaca/projeto-visao-computacional) | Controla o mouse do computador por gestos da mão, usando só a webcam, com teclado na tela e processamento local. | Python, MediaPipe, pytest |
 | Simulador de consumo de água | Calcula o consumo mensal de uma casa, compara com a média brasileira e sugere economia com IA. Projeto Destaque na SNCT 2025. | Next.js, OpenAI API |
 | Nexus Digital | Landing page de uma agência de marketing esportivo, com contato via WhatsApp e animações de rolagem. | Next.js, TypeScript, Framer Motion |
 
