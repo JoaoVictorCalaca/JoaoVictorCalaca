@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Developing since 2022<br>📚 I'm currently learning Full Stack development<br>
+<p align="left">Developing since 2022<br> I'm currently learning Full Stack development<br>
 
 ###
 
